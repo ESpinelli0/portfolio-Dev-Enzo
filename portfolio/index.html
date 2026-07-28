@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Enzo Spinelli Matheus, estudante de ADS no Mackenzie e desenvolvedor back-end com Python, SQL, SQLite, arquitetura em camadas e FastAPI em aprendizado." />
+  <title>Enzo Spinelli Matheus | Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#070a12" />
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-brand">&lt;enzo.dev /&gt;</div>
+    <div class="loader-track"><span></span></div>
+    <small>Inicializando portfólio...</small>
+  </div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="noise"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="brand">&lt;enzo.dev /&gt;</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#stack">Stack</a>
+        <a href="#jornada">Jornada</a>
+        <a href="#projetos">Projetos</a>
+        <a href="assets/curriculo-enzo-spinelli-matheus.pdf" class="nav-cta" download>Baixar currículo</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow"><span class="status-dot"></span>Disponível para oportunidades</div>
+          <p class="hero-kicker">Olá, eu sou</p>
+          <h1>Enzo Spinelli<span>.</span></h1>
+          <h2><span id="typingRole">Backend Developer</span><span class="typing-caret">_</span></h2>
+          <p class="hero-description">Estudante de ADS no Mackenzie e desenvolvedor back-end com foco em <strong>Python</strong>, Programação Orientada a Objetos, arquitetura em camadas, SQL e SQLite. Atualmente evoluindo em <strong>FastAPI</strong> e PostgreSQL.</p>
+          <div class="hero-actions">
+            <a href="https://github.com/ESpinelli0" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Abrir GitHub</a>
+            <a href="https://www.linkedin.com/in/enzospinelli/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="assets/curriculo-enzo-spinelli-matheus.pdf" class="btn btn-secondary" download>Baixar currículo</a>
+          </div>
+          <div class="hero-meta">
+            <div><span>Formação</span><strong>Mackenzie · ADS 3/5</strong></div>
+            <div><span>Objetivo</span><strong>Estágio em desenvolvimento back-end</strong></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal"><div class="hero-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="terminal-card">
+            <div class="terminal-top"><div class="terminal-dots"><span></span><span></span><span></span></div><span>backend.py</span></div>
+            <div class="terminal-body"><pre><code><span class="code-purple">from</span> fastapi <span class="code-purple">import</span> FastAPI
+
+app = FastAPI()
+
+<span class="code-purple">@app</span>.get(<span class="code-green">"/profile"</span>)
+<span class="code-purple">async def</span> <span class="code-blue">profile</span>():
+    <span class="code-purple">return</span> {
+        <span class="code-green">"developer"</span>: <span class="code-green">"Enzo Spinelli Matheus"</span>,
+        <span class="code-green">"focus"</span>: [<span class="code-green">"Python"</span>, <span class="code-green">"FastAPI"</span>, <span class="code-green">"Databases"</span>],
+        <span class="code-green">"status"</span>: <span class="code-green">"learning"</span>
+    }</code></pre></div>
+          </div>
+          <div class="floating-badge badge-python">Python</div>
+          <div class="floating-badge badge-api">FastAPI</div>
+          <div class="floating-badge badge-db">SQL</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-number">01</span><div><p class="section-label">Sobre mim</p><h2>Construindo uma carreira sólida no back-end.</h2></div></div>
+        <div class="about-grid">
+          <article class="about-card glass reveal">
+            <p>Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> pela Universidade Presbiteriana Mackenzie, com interesse em desenvolvimento back-end e engenharia de software.</p>
+            <p>Desenvolvo aplicações em <strong>Python</strong> utilizando Programação Orientada a Objetos, Repository Pattern, Service Layer, arquitetura em camadas, autenticação, validação de dados e hash de senhas.</p>
+            <p>Busco uma oportunidade de estágio para aplicar meus conhecimentos em Python, SQL e arquitetura de software, contribuindo com soluções eficientes enquanto continuo evoluindo profissionalmente.</p>
+          </article>
+          <div class="about-stats reveal">
+            <div class="stat-card glass"><strong><span data-counter="3">0</span>/5</strong><span>Semestres concluídos</span></div>
+            <div class="stat-card glass"><strong>Python</strong><span>Linguagem principal</span></div>
+            <div class="stat-card glass"><strong>FastAPI</strong><span>Aprendizado atual</span></div>
+            <div class="stat-card glass"><strong>SQL</strong><span>Modelagem relacional</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-number">02</span><div><p class="section-label">Tecnologias</p><h2>Ferramentas que fazem parte da minha evolução.</h2></div></div>
+        <div class="stack-grid">
+          <article class="tech-card reveal"><div class="tech-icon">Py</div><h3>Python</h3><p>Linguagem principal para lógica, automação e desenvolvimento back-end.</p><span class="tag tag-strong">Foco principal</span></article>
+          <article class="tech-card reveal"><div class="tech-icon">POO</div><h3>Arquitetura back-end</h3><p>POO, Repository Pattern, Service Layer, arquitetura em camadas, autenticação e validação de dados.</p><span class="tag tag-strong">Aplicado no SpinBank</span></article>
+          <article class="tech-card reveal"><div class="tech-icon">SQL</div><h3>Banco de dados</h3><p>Modelagem, consultas, relacionamentos e integração com aplicações.</p><span class="tag">Estudando</span></article>
+          <article class="tech-card reveal"><div class="tech-icon">Git</div><h3>Git & GitHub</h3><p>Versionamento, organização de repositórios e evolução de projetos.</p><span class="tag">Prática contínua</span></article>
+          <article class="tech-card reveal"><div class="tech-icon">FA</div><h3>FastAPI</h3><p>Framework que estou aprendendo para transformar minha base em Python em APIs modernas.</p><span class="tag">Em aprendizado</span></article>
+          <article class="tech-card reveal"><div class="tech-icon">DB</div><h3>SQLite3 & PostgreSQL</h3><p>Atualmente praticando persistência com SQLite3 e avançando para dominar PostgreSQL em aplicações profissionais.</p><span class="tag tag-strong">SQLite3 agora · PostgreSQL em foco</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey" id="jornada">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-number">03</span><div><p class="section-label">Jornada</p><h2>Aprendizado consistente, etapa por etapa.</h2></div></div>
+        <div class="timeline">
+          <div class="timeline-line"></div>
+          <article class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content glass"><span>Formação acadêmica</span><h3>ADS — Mackenzie</h3><p>3º semestre de 5, aprofundando fundamentos de programação, sistemas e tecnologia.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content glass"><span>Base técnica</span><h3>Python</h3><p>Estruturas, funções, orientação a objetos, tratamento de erros e projetos práticos.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content glass"><span>Momento atual</span><h3>FastAPI + SQLite3 → PostgreSQL</h3><p>Construção de APIs e persistência com SQLite3, enquanto aprofundo PostgreSQL, modelagem relacional e consultas SQL.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content glass"><span>Próximos passos</span><h3>Docker, testes e deploy</h3><p>Preparando a base para aplicações mais profissionais, seguras e escaláveis.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projetos">
+      <div class="projects-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-number">04</span><div><p class="section-label">Projetos</p><h2>Projetos feitos para resolver problemas de verdade.</h2></div></div>
+
+        <div class="projects-showcase">
+          <article class="project-hero-card reveal clickable-project" data-project-url="https://github.com/ESpinelli0/SpinBank" tabindex="0" role="link" aria-label="Abrir projeto SpinBank no GitHub">
+            <div class="project-copy">
+              <div class="project-topline"><span class="project-index">01 / Destaque</span><span class="project-status"><i></i> Projeto publicado</span></div>
+              <span class="project-type">Aplicação back-end</span>
+              <h3>SpinBank</h3>
+              <p>Sistema bancário desenvolvido em Python para consolidar conhecimentos em arquitetura de software. O projeto utiliza POO, Repository Pattern, Service Layer, SQL, SQLite, autenticação, hash de senhas e controle de permissões.</p>
+              <div class="project-features">
+                <div><strong>Arquitetura</strong><span>Repository + Service Layer</span></div>
+                <div><strong>Segurança</strong><span>bcrypt e permissões</span></div>
+                <div><strong>Persistência</strong><span>SQL + SQLite3</span></div>
+              </div>
+              <div class="project-tags"><span>Python</span><span>SQLite3</span><span>SQL</span><span>bcrypt</span><span>POO</span><span>Git</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/ESpinelli0/SpinBank" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Abrir no GitHub <span>↗</span></a>
+                <a href="https://github.com/ESpinelli0" class="project-text-link" target="_blank" rel="noopener noreferrer">Ver outros repositórios</a>
+              </div>
+            </div>
+
+            <div class="project-preview" aria-hidden="true">
+              <div class="preview-window">
+                <div class="preview-bar"><div><span></span><span></span><span></span></div><small>spinbank / dashboard</small><b>•••</b></div>
+                <div class="bank-shell">
+                  <aside class="bank-sidebar"><div class="bank-logo">S</div><i></i><i></i><i></i><i></i><div class="bank-avatar"></div></aside>
+                  <div class="bank-main">
+                    <div class="bank-header"><div><small>Bem-vindo de volta</small><strong>Enzo Spinelli</strong></div><span>•••</span></div>
+                    <div class="balance-card"><small>Saldo disponível</small><strong>R$ 12.480,00</strong><div><span>Conta • 0001842</span><b>SPIN</b></div></div>
+                    <div class="bank-stats"><div><small>Entradas</small><strong>+ R$ 4.250</strong></div><div><small>Saídas</small><strong>- R$ 1.870</strong></div></div>
+                    <div class="transactions"><div class="transactions-head"><strong>Transações recentes</strong><span>Ver todas</span></div><div class="transaction"><i>↗</i><span><b>Transferência</b><small>Hoje, 14:20</small></span><strong>- R$ 250</strong></div><div class="transaction"><i>+</i><span><b>Depósito</b><small>Ontem, 09:15</small></span><strong class="positive">+ R$ 1.200</strong></div></div>
+                  </div>
+                </div>
+              </div>
+              <span class="code-chip chip-one">auth_service.py</span><span class="code-chip chip-two">SQLite3</span><span class="code-chip chip-three">bcrypt ✓</span>
+            </div>
+          </article>
+
+          <div class="project-lab-grid">
+            <article class="project-lab reveal">
+              <div class="lab-icon">API</div>
+              <div><span class="project-type">Em desenvolvimento</span><h3>API de Usuários</h3><p>Rotas REST, validação de dados e integração com banco usando FastAPI e Pydantic.</p></div>
+              <div class="project-tags"><span>FastAPI</span><span>Pydantic</span><span>SQL</span></div>
+              <a href="https://github.com/ESpinelli0" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub">Explorar GitHub ↗</a>
+            </article>
+            <article class="project-lab reveal">
+              <div class="lab-icon">JWT</div>
+              <div><span class="project-type">Próximo estudo</span><h3>Autenticação moderna</h3><p>Login seguro, tokens JWT, controle de acesso e organização em arquitetura de camadas.</p></div>
+              <div class="project-tags"><span>Python</span><span>JWT</span><span>FastAPI</span></div>
+              <a href="https://github.com/ESpinelli0" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub">Acompanhar evolução ↗</a>
+            </article>
+            <aside class="github-strip reveal">
+              <div><span class="section-label">Código aberto</span><h3>Veja minha evolução em tempo real.</h3></div>
+              <a href="https://github.com/ESpinelli0" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">github.com/ESpinelli0 ↗</a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section learning">
+      <div class="container">
+        <div class="learning-box glass reveal">
+          <div><p class="section-label">Estudos atuais</p><h2>O que estou aprofundando agora.</h2></div>
+          <div class="learning-list">
+            <div class="learning-item"><div><span>Python, POO e arquitetura em camadas</span><strong>Aplicação prática</strong></div><div class="progress"><span style="width:88%"></span></div></div>
+            <div class="learning-item"><div><span>FastAPI</span><strong>Em evolução</strong></div><div class="progress"><span style="width:62%"></span></div></div>
+            <div class="learning-item"><div><span>SQL e SQLite</span><strong>Base atual</strong></div><div class="progress"><span style="width:76%"></span></div></div>
+            <div class="learning-item"><div><span>PostgreSQL</span><strong>Em aprofundamento</strong></div><div class="progress"><span style="width:54%"></span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container">
+        <div class="contact-card reveal"><div><p class="section-label">Contato</p><h2>Vamos conversar sobre uma oportunidade?</h2><p>Busco estágio em desenvolvimento back-end e engenharia de software. Estou em Embu das Artes — SP e disponível para conexões profissionais.</p><div class="contact-details"><a href="mailto:enzosmatheus@gmail.com">enzosmatheus@gmail.com</a><a href="tel:+5511972009514">(11) 97200-9514</a><span>Embu das Artes — SP</span></div></div><div class="contact-actions"><a href="mailto:enzosmatheus@gmail.com" class="btn btn-primary">Enviar e-mail</a><a href="https://www.linkedin.com/in/enzospinelli/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/ESpinelli0" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a><a href="assets/curriculo-enzo-spinelli-matheus.pdf" class="btn btn-secondary" download>Currículo PDF</a></div></div>
+      </div>
+    </section>
+  </main>
+
+
+  <div class="exit-modal" id="exitModal" aria-hidden="true">
+    <div class="exit-modal-backdrop" data-close-exit></div>
+    <section class="exit-modal-card" role="dialog" aria-modal="true" aria-labelledby="exitTitle">
+      <button class="exit-modal-close" type="button" aria-label="Fechar notificação" data-close-exit>×</button>
+      <span class="exit-modal-label">Antes de você ir...</span>
+      <h2 id="exitTitle">Que tal conhecer meus projetos?</h2>
+      <p>Estou construindo aplicações com Python, FastAPI, SQLite3 e aprofundando PostgreSQL. Veja um pouco da minha evolução prática.</p>
+      <div class="exit-modal-actions">
+        <a href="https://github.com/ESpinelli0" class="btn btn-primary" id="exitProjects" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
+        <button class="btn btn-secondary" type="button" data-close-exit>Continuar navegando</button>
+      </div>
+    </section>
+  </div>
+
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Voltar ao topo">
+    <span>↑</span>
+  </button>
+
+  <footer class="footer"><div class="container footer-content"><p>© <span id="year"></span> Enzo Spinelli Matheus. Desenvolvido com HTML, CSS e JavaScript.</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
